@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PitStopTalk</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">PitStopTalk</div>
+    <ul class="nav-links">
+      <li><button data-view="home">Home</button></li>
+      <li><button data-view="feed">Feed</button></li>
+      <li><button data-view="search">Search</button></li>
+      <li><button data-view="profile">Profile</button></li>
+      <li><button data-view="login">Login</button></li>
+      <li><button data-view="register">Register</button></li>
+      <li><button data-view="logout" style="display:none">Logout</button></li>
+    </ul>
+  </nav>
+
+  <!-- Main homepage panels -->
+  <main id="homepage">
+
+    <!-- Real F1 Updates -->
+<div class="panel" id="live-f1-news">
+  <p class="text-muted">Loading F1 news...</p>
+</div>
+
+<div class="panel" id="live-driver-data">
+  <p class="text-muted">Loading driver data...</p>
+</div>
+
+
+    <div class="panel" id="latest-news">
+      <h3><i class="fa-solid fa-newspaper"></i> My News</h3>
+
+      <div class="news-item" data-view="news" data-id="1">
+        <h5>Title Fight Heats Up: Max, Lando & Oscar Split by Just 16 Points</h5>
+        <small>27 Nov 2025 | Championship Battle</small>
+        <p>
+          The 2025 title fight just got real as the top three are locked in the
+          closest fight in years...
+        </p>
+      </div>
+
+      <div class="news-item" data-view="news" data-id="2">
+        <h5>Hamilton Addresses Retirement Rumors After Difficult Weekend</h5>
+        <small>25 Nov 2025 | Paddock Talk</small>
+        <p>
+          Lewis Hamilton spoke openly about his struggles in recent races,
+          shutting down retirement whispers...
+        </p>
+      </div>
+
+      <div class="news-item" data-view="news" data-id="3">
+        <h5>McLaren’s New Aero Upgrade Sparks Panic in Red Bull Camp</h5>
+        <small>22 Nov 2025 | Tech Insight</small>
+        <p>
+          McLaren’s latest update has put the paddock on notice with gains that
+          stunned their rivals...
+        </p>
+      </div>
+    </div>
+
+    <div class="panel" id="driver-standings">
+      <h3><i class="fa-solid fa-flag-checkered"></i> Driver Standings</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Position</th>
+            <th>Driver</th>
+            <th>Team</th>
+            <th>Points</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Lando Norris</td><td>McLaren</td><td>423</td></tr>
+          <tr><td>2</td><td>Max Verstappen</td><td>Red Bull</td><td>421</td></tr>
+          <tr><td>3</td><td>Oscar Piastri</td><td>McLaren</td><td>410</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel" id="season-schedule">
+      <h3><i class="fa-solid fa-calendar-days"></i> Season Schedule</h3>
+      <ul>
+        <li><strong>Las Vegas GP</strong> – Las Vegas, USA – 22 Nov 2025</li>
+        <li><strong>Qatar GP</strong> – Lusail, Qatar – 30 Nov 2025</li>
+        <li><strong>Abu Dhabi GP</strong> – Abu Dhabi, UAE – 7 Dec 2025</li>
+      </ul>
+    </div>
+
+    <div class="panel" id="past-champions">
+      <h3><i class="fa-solid fa-trophy"></i> Past Champions</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Driver</th>
+            <th>Team</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>2025</td><td>Lando Norris</td><td>McLaren</td></tr>
+          <tr><td>2024</td><td>Max Verstappen</td><td>Red Bull</td></tr>
+          <tr><td>2023</td><td>Max Verstappen</td><td>Red Bull</td></tr>
+          <tr><td>2022</td><td>Max Verstappen</td><td>Red Bull</td></tr>
+          <tr><td>2021</td><td>Max Verstappen</td><td>Red Bull</td></tr>
+          <tr><td>2020</td><td>Lewis Hamilton</td><td>Mercedes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <div id="app"></div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
